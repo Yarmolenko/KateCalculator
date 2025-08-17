@@ -1,0 +1,15 @@
+D:\C#\OOP\CalculatorApp\bin\Debug\CalculatorApp.exe.config
+D:\C#\OOP\CalculatorApp\bin\Debug\CalculatorApp.exe
+D:\C#\OOP\CalculatorApp\bin\Debug\CalculatorApp.pdb
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp.csproj.AssemblyReference.cache
+D:\C#\OOP\CalculatorApp\obj\Debug\MainWindow.g.cs
+D:\C#\OOP\CalculatorApp\obj\Debug\App.g.cs
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp_MarkupCompile.cache
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp_MarkupCompile.lref
+D:\C#\OOP\CalculatorApp\obj\Debug\MainWindow.baml
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp.g.resources
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp.Properties.Resources.resources
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp.csproj.GenerateResource.cache
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp.csproj.CoreCompileInputs.cache
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp.exe
+D:\C#\OOP\CalculatorApp\obj\Debug\CalculatorApp.pdb
